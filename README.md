@@ -154,7 +154,7 @@ resources:
 
 ## How I used AI
 
-> **Important before submitting:** Update this section so it accurately reflects *your* own verification, edits, and any Part 4 debugging work you perform.
+
 
 - **Tool used:** Antigravity (AI coding assistant).
 - **Used for:** Scaffolding the Part 1 Python HTTP service, multi-stage `Dockerfile`, `.dockerignore`, and unit tests; the Part 2 Helm chart (`chart/`); the Part 3 idempotent `setup.sh`; the Part 5 draft in `ANSWERS.md`; the Part 6 draft in `README.md`; and troubleshooting local Windows/WSL2 environment setup (curl.exe, Docker TLS pull error, Smart App Control blocking helm.exe, WSL2 Docker socket permissions, and kubeconfig).

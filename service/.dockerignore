@@ -1,0 +1,29 @@
+# Version control
+.git
+.gitignore
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Tests and local dev files
+test_*.py
+*_test.py
+.env
+.env.*
+*.log
+
+# IDE / OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Repo docs and unrelated files
+README.md
+ANSWERS.md
+*.md

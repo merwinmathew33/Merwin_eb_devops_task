@@ -1,0 +1,8 @@
+{{ .Chart.Name }} has been deployed to namespace "{{ .Release.Namespace }}" as release "{{ .Release.Name }}".
+
+Verify the deployment:
+  kubectl get pods,svc,ingress,cm -n {{ .Release.Namespace }}
+
+Reach the service via Ingress:
+  curl --resolve {{ .Values.ingress.host }}:80:127.0.0.1 http://{{ .Values.ingress.host }}/
+  curl --resolve {{ .Values.ingress.host }}:80:127.0.0.1 -i http://{{ .Values.ingress.host }}/healthz
